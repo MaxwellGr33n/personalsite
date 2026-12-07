@@ -1,0 +1,13 @@
+:root {
+    color-scheme: light dark;
+}
+
+body {
+    /* em-based so the column grows with the text size */
+    max-width: 38em;
+    margin: 3em auto;
+    padding: 0 1.25em;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
